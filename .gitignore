@@ -1,0 +1,199 @@
+# Arquivo .gitignore para RPA Studio
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# === VIRTUAL ENVIRONMENTS ===
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+.ropeproject
+
+# === JUPYTER ===
+.ipynb_checkpoints
+
+# === PYTEST ===
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+.cache
+
+# === MYPY ===
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# === PROFILING ===
+.prof
+
+# === LOGS ===
+*.log
+logs/
+data/logs/
+
+# === RPA STUDIO SPECIFIC ===
+# Dados da aplicação
+data/workflows/
+data/packages/
+data/config/credentials.json
+data/temp/
+data/cache/
+
+# Assets privados
+resources/models/
+resources/private/
+
+# Configurações locais
+config/local/
+.env.local
+
+# === DATABASES ===
+*.db
+*.sqlite
+*.sqlite3
+
+# === TEMP FILES ===
+tmp/
+temp/
+*.tmp
+
+# === OS SPECIFIC ===
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# === BACKUP FILES ===
+*.bak
+*.backup
+*.old
+
+# === COMPRESSION ===
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# === CREDENTIALS & SECRETS ===
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+.secrets
+api_keys.json
+
+# === SELENIUM ===
+chromedriver.exe
+geckodriver.exe
+edgedriver.exe
+drivers/
+
+# === PYINSTALLER ===
+*.manifest
+*.spec
+build/
+dist/
+
+# === DOCUMENTATION ===
+docs/_build/
+site/
+
+# === TESTING ===
+.coverage.*
+coverage.xml
+*.cover
+.hypothesis/
+
+# === PROFILING ===
+*.prof
+
+# === SPECIFIC PATTERNS ===
+# Não versionar workflows de teste
+test_*.json
+workflow_test_*.json
+
+# Arquivos de exemplo com dados reais
+*_real_data.*
+*_production.*
+
+# Screenshots de testes
+screenshots/
+test_images/
+
+# === END ===

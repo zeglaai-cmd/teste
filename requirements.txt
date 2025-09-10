@@ -1,0 +1,97 @@
+"""
+Requirements.txt - Dependências do projeto (CORRIGIDO)
+
+Arquivo: requirements.txt
+"""
+
+# ================================
+# RPA STUDIO - DEPENDÊNCIAS CORE
+# ================================
+
+# Interface gráfica (PySide6)
+PySide6>=6.5.0,<7.0.0
+
+# Automação de interface
+pyautogui>=0.9.54
+pywinauto>=0.6.8; platform_system=="Windows"
+pynput>=1.7.6
+
+# Automação web
+selenium>=4.15.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Manipulação de arquivos
+openpyxl>=3.1.0
+pandas>=2.1.0
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+Pillow>=10.0.0
+
+# IA/ML (Opcionais)
+openai>=1.3.0
+anthropic>=0.7.0
+
+# Databases
+sqlite3  # Built-in - REMOVIDO (era erro)
+
+# Utilitários
+python-dotenv>=1.0.0
+pydantic>=2.4.0
+pyyaml>=6.0.1
+jinja2>=3.1.2
+jsonschema>=4.19.0
+
+# Logging e debugging
+loguru>=0.7.0
+rich>=13.6.0
+
+# Data e tempo
+python-dateutil>=2.8.0
+
+# Segurança
+cryptography>=41.0.0
+
+# Testes (Desenvolvimento)
+pytest>=7.4.0
+pytest-qt>=4.2.0
+pytest-mock>=3.11.0
+
+# ================================
+# DEPENDÊNCIAS OPCIONAIS
+# ================================
+
+# OCR (Reconhecimento de texto)
+# pytesseract>=0.3.10
+# opencv-python>=4.8.0
+
+# Processamento de imagem avançado  
+# scikit-image>=0.21.0
+
+# Análise de dados avançada
+# numpy>=1.24.0
+# matplotlib>=3.7.0
+
+# Integração com Office
+# win32com; platform_system=="Windows"
+
+# APIs específicas
+# google-api-python-client>=2.100.0
+# slack-sdk>=3.22.0
+
+# ================================
+# NOTAS DE INSTALAÇÃO
+# ================================
+
+# Para instalar dependências básicas:
+# pip install -r requirements.txt
+
+# Para desenvolvimento:
+# pip install -r requirements.txt pytest pytest-qt pytest-mock
+
+# Para recursos avançados, descomente seções específicas acima
+
+# Dependências de sistema necessárias:
+# - Chrome/Firefox/Edge para automação web
+# - Tesseract OCR (se usar pytesseract)
+# - Microsoft Office (se usar win32com)

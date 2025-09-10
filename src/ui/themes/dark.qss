@@ -1,0 +1,49 @@
+/* Tema Escuro para RPA Studio */
+
+QMainWindow {
+    background-color: #2d2d30;
+    color: #f1f1f1;
+}
+
+QTabWidget::pane {
+    border: 1px solid #3f3f46;
+    background-color: #1e1e1e;
+}
+
+QTabBar::tab {
+    background-color: #3c3c3c;
+    color: #f1f1f1;
+    border: 1px solid #3f3f46;
+    padding: 8px 16px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #1e1e1e;
+    border-bottom: 1px solid #1e1e1e;
+}
+
+QTabBar::tab:hover {
+    background-color: #454545;
+}
+
+QPushButton {
+    background-color: #0078d4;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+QPushButton:hover {
+    background-color: #106ebe;
+}
+
+QLabel {
+    color: #f1f1f1;
+}
+
+QStatusBar {
+    background-color: #2d2d30;
+    border-top: 1px solid #3f3f46;
+}
